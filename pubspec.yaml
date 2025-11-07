@@ -16,6 +16,8 @@ dependencies:
 
   # Url launcher for call, email, sms
   url_launcher: ^6.1.10
+  google_fonts: ^6.1.0
+
 
 dev_dependencies:
   flutter_test:
@@ -27,3 +29,4 @@ flutter:
 
   assets:
     - assets/images/my_photo.jpg
+
